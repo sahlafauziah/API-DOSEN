@@ -1,17 +1,14 @@
-const express = require("express");
+const express = require('express');
+const bodyParser = require('body-parser');
+const dosenController = require('./controllers/dosenController');
+
 const app = express();
-const port = 3000;
+const PORT = 3000;
 
-app.use(express.json());
+app.use(bodyParser.json());
 
-const dosen = require("./controllers/dosenController");
+app.use('/dosen', dosenController);
 
-app.get("/dosen", dosen.getDosen);
-app.get("/dosen/:nidn", dosen.getDosenById);
-app.post("/dosen", dosen.addDosen);
-app.put("/dosen/:nidn", dosen.updateDosen);
-app.delete("/dosen/:nidn", dosen.deleteDosen);
-
-app.listen(port, () => {
-    console.log(`Server berjalan di http://localhost:${port}`);
+app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
 });

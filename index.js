@@ -9,11 +9,11 @@ fetch('http://localhost:3000/dosen/1001')
     .catch(error => console.error('GET BY ID Error:', error));
 
 const newDosen = {
-    nidn: "1005",
-    nama_dosen: "Dr.serenity",
-    gender: "P",
-    prodi: "SI",
-    email: "serenity@nusaputra.ac.id"
+    nidn: "1006",
+    nama_dosen: "Muhammad",
+    gender: "L",
+    prodi: "TE",
+    email: "Muh@nusaputra.ac.id"
 };
 
 fetch('http://localhost:3000/dosen', {
@@ -29,10 +29,10 @@ fetch('http://localhost:3000/dosen', {
 
 
 const updatedDosen = {
-    nama_dosen: "Pirni Anggraini, M.Kom",
+    nama_dosen: "Pirni Aja, M.Kom",
     gender: "P",
     prodi: "SI",
-    email: "pirnianggraini@nusaputra.ac.id"
+    email: "pirni@nusaputra.ac.id"
 };
 
 fetch('http://localhost:3000/dosen/1002', {
